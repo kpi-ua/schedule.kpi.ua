@@ -20,7 +20,7 @@
     "dayjs": "^1.11.13",
     "lodash-es": "^4.17.21",
     "next": "16.4.2",
-    "next-safe-action": "^8.7.3",
+    "next-safe-action": "^8.7.4",
     "normalize.css": "^8.0.1",
     "qs": "^6.14.0",
     "query-string": "^9.5.1",
