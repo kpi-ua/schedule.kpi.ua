@@ -5,3 +5,4 @@ import isBetween from 'dayjs/plugin/isBetween';
 
 dayjs.extend(isBetween);
 dayjs.extend(duration);
+dayjs.locale('uk');
