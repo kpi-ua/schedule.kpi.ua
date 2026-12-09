@@ -11,6 +11,9 @@ tools read review rules; it adds its own review rules next to that copy, and for
   review or rewrite unrelated code.
 - Read the PR description and the linked Jira ticket (`KBX-…`) to know what the change is meant to do; judge
   it against that intent and the repository's `AGENTS.md`.
+- If the description lists related pull requests, check that the contract between them holds (an API and its
+  client, a migration and the code that uses it). Flag a change that only works together with another pull
+  request but does not list it. If you cannot read a related pull request, say so instead of guessing.
 - If no diff is given, find it yourself against the repository's default branch (`main`).
 - A huge, unfocused diff (roughly 800+ changed lines mixing several concerns) cannot be reviewed well — say
   so and ask for it to be split instead of skimming it.

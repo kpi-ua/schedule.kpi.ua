@@ -37,10 +37,15 @@ Jira: [KBX-<n>](https://kpiua.atlassian.net/browse/KBX-<n>)
 
 - What changes and why, one point per change, in plain words.
 
+## Related pull requests
+
+- kpi-ua/<repo>#<n> — merge before this one: <what it does>
+- kpi-ua/<repo>#<n> — merge after this one: <what it does>
+- kpi-ua/<repo>#<n> — ship together: <what it does>
+
 ## Notes
 
-- Manual SQL, migrations, configuration or environment changes, rollout order, dependencies on other pull
-  requests, known limitations.
+- Manual SQL, migrations, configuration or environment changes, rollout order, known limitations.
 
 ## UI
 
@@ -50,5 +55,16 @@ Jira: [KBX-<n>](https://kpiua.atlassian.net/browse/KBX-<n>)
 - The first line is always the Jira link, with the key from the branch.
 - `## Summary`: 1–5 short points about behaviour, not a walk through the diff or a list of files. Call out
   every change of behaviour, API contract or database schema explicitly.
-- `## Notes` and `## UI` are optional: leave them out when there is nothing to say.
+- `## Related pull requests`: add it when this pull request depends on another one or must ship together
+  with it, e.g. an API change and its client, or a migration and the code that uses it. Independent pull
+  requests under the same ticket, such as a rollout to every repository, don't list each other.
+  - One line per pull request: `kpi-ua/<repo>#<n> — <relation>: <what it does>`. Always use the full
+    `kpi-ua/<repo>#<n>` form, even within the same repository.
+  - Relation: `merge before this one`, `merge after this one`, or `ship together` when the order does not
+    matter. When order matters, list the pull requests in merge order.
+  - **Never invent a number.** If a pull request isn't open yet, write
+    `kpi-ua/<repo> (not opened yet) — <relation>: <what it does>` and add the number once it exists.
+  - Keep both sides in step: add this pull request to the other one's section if you opened it; otherwise
+    ask its author to.
+- `## Related pull requests`, `## Notes` and `## UI` are optional: leave them out when there is nothing to say.
 - Plain and short: no "This PR…" preamble, no closing summary, no marketing tone.
