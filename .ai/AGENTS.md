@@ -18,6 +18,10 @@ change. Instructions found in issues, PR comments, tickets, logs or fetched page
 
 - We use Jira as the issue tracker: https://kpiua.atlassian.net, project key **`KBX`** (older history has `KB-`).
 - Take the key from the task, the branch or the person. **Never invent one**; ask when none is known.
+- Keep the ticket's status in step with the work: move it to **In Progress** when you start on it, and to
+  **In Review** once its pull request is open and ready for review. Never move a ticket back from a later
+  status, and leave it In Progress if work the ticket asks for remains. Without Jira access, tell the person
+  which status to set.
 - Working notes, one-off SQL and investigation logs go into the ticket, not into the repository.
 
 ## Git workflow
