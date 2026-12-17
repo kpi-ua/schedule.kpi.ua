@@ -21,6 +21,8 @@ these texts without reading it. Write everything in **English**.
 - One ticket per commit.
 - Body only when it helps: a blank line, then _why_ the change is made, wrapped at 72 characters. Not a list
   of the changed files.
+- No tool attribution: no `Co-Authored-By` trailer for an agent or tool, no link to an agent session, no
+  "Generated with/by …" line. A trailer for a person who co-wrote the change is fine.
 
 ## Pull request title
 
@@ -68,3 +70,5 @@ Jira: [KBX-<n>](https://kpiua.atlassian.net/browse/KBX-<n>)
     ask its author to.
 - `## Related pull requests`, `## Notes` and `## UI` are optional: leave them out when there is nothing to say.
 - Plain and short: no "This PR…" preamble, no closing summary, no marketing tone.
+- No tool attribution: no "Generated with/by …" line, no link to an agent session, no tool badge or emoji
+  footer. The description ends with its last section.
