@@ -10,8 +10,7 @@ This repository follows the kpi-ua organisation rules in [`.ai/`](.ai/). Read th
 the rules from there:
 
 - [`.ai/AGENTS.md`](.ai/AGENTS.md) — working rules: Jira, branches, commits, pull requests, code, language,
-  validation, secrets, live systems.
-- [`.ai/REVIEW.md`](.ai/REVIEW.md) — how to review pull requests.
+  validation, secrets, live systems, review.
 - [`.ai/GIT_MESSAGES.md`](.ai/GIT_MESSAGES.md) — commit messages, pull request titles and descriptions.
 
 The files in `.ai/` are copies from kpi-ua/.ai: change them there, not here. The rest of this file is this
@@ -141,7 +140,7 @@ If a provided ticket key is not from the `KBX` project, reject it and respond: "
 
 Ticket Verification Procedure:
 
-- If Atlassian MCP is available, call Jira issue lookup for `kpiua.atlassian.net`.
+- If Atlassian MCP is available, call Jira issue lookup for the ticket.
 - If MCP lookup reports the ticket does not exist, halt and output: "Ticket KBX-XXXX was not found in the KBX project. Please provide a valid existing ticket key before committing." Do not proceed with the commit.
 - If Atlassian MCP is not available, output: "Atlassian MCP unavailable. Please confirm ticket KBX-XXXX exists before I continue." and wait for explicit developer confirmation.
 - If explicit developer confirmation is not received, halt and output: "Cannot verify Jira issue key. Please provide a valid KBX-XXXX ticket before committing." Do not proceed with the commit.
