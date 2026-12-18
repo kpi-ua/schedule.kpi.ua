@@ -1,11 +1,12 @@
+const pluralRules = new Intl.PluralRules('uk');
+
 export const pluralizeDays = (value: number) => {
-  if (value === 1) {
-    return 'день';
+  switch (pluralRules.select(value)) {
+    case 'one':
+      return 'день';
+    case 'few':
+      return 'дні';
+    default:
+      return 'днів';
   }
-
-  if (value > 1 && value < 5) {
-    return 'дні';
-  }
-
-  return 'днів';
 };
