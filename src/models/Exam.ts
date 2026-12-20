@@ -1,9 +1,10 @@
+import { EntityWithNameAndId } from './EntityWithNameAndId';
+
 export interface Exam {
   daysLeft: number;
   id: string;
   date: string;
-  lecturerName: string;
-  lecturerId: string;
+  lecturer: EntityWithNameAndId | null;
   room: string;
   subjectShort: string;
   subject: string;
