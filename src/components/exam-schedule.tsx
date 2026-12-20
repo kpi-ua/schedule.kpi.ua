@@ -37,7 +37,7 @@ const renderDaysLeft = (daysLeft: number) => {
 };
 
 export const ExamSchedule = ({ exam }: Props) => {
-  const { subject, lecturerName, room } = exam;
+  const { subject, lecturer, room } = exam;
 
   const date = dayjs(exam.date);
   const daysLeft = getDaysLeft(exam.date);
@@ -59,7 +59,7 @@ export const ExamSchedule = ({ exam }: Props) => {
           </div>
           <div className="relative mt-2.5 flex items-center gap-1 text-[13px] leading-4 font-semibold text-primary-font">
             <TeacherIcon />
-            {lecturerName}
+            {lecturer?.name}
           </div>
           <div className="relative mt-2.5 flex items-center gap-1.75 text-[13px] leading-4 font-semibold text-primary-font">
             <LocationIcon />
