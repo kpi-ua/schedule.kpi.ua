@@ -40,9 +40,13 @@ export const Footer = () => {
       </section>
       <section className={footerSectionClassName}>
         <p>
-          <Link href="/about">Про проєкт</Link>
+          <Link href="/about" prefetch={false}>
+            Про проєкт
+          </Link>
           <br />
-          <Link href="/contacts">Контакти</Link>
+          <Link href="/contacts" prefetch={false}>
+            Контакти
+          </Link>
         </p>
         <p>Використання матеріалу сайту тільки з обов’язковим посиланням на schedule.kpi.ua</p>
       </section>

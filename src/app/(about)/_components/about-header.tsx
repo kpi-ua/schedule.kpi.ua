@@ -15,7 +15,7 @@ export const AboutHeader = () => {
 
   return (
     <header ref={headerRef} className="flex items-center justify-between py-7">
-      <Link className="w-32.5" href="/">
+      <Link className="w-32.5" href="/" prefetch={false}>
         <LogoIcon className="max-h-10 w-full max-w-29 2xl:max-h-16 2xl:max-w-46.25" />
       </Link>
       <DefaultMenu pathname={pathname} />
