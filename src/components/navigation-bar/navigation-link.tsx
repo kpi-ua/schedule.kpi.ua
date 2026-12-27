@@ -38,6 +38,7 @@ export const NavigationLink = ({ value, label }: Props) => {
     <Link
       key={value}
       href={getLinkUrl(value)}
+      prefetch={false}
       className={cn(
         "relative cursor-pointer snap-center text-[18px] leading-[1.43] font-bold tracking-[0.01em] text-black no-underline snap-always after:-top-3 after:hidden after:h-0.5 after:rounded-md after:bg-black after:content-['']",
         isActive && 'after:block',

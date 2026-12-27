@@ -42,6 +42,7 @@ export const GroupProperty = ({ groups }: Props) => {
               onClick={handleGroupClick(group)}
               key={group.id}
               href={getGroupLink(group.id)}
+              prefetch={false}
             >
               {group.name}
             </Link>

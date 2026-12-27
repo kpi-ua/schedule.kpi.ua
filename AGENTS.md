@@ -97,6 +97,10 @@ pnpm prettier:fix # Prettier write
 - The week switch (`useWeekContext`) and the responsive day-slice (`useSliceOptionsContext`) are the only client-side React Context state, both seeded from server-fetched data (`currentTime`) and scoped to the `(schedule)` route group.
 - Components that read `useSearchParams`/`usePathname`/`useRouter` or any of the above contexts must have `'use client'` at the top of the file.
 
+### Links
+
+- Every `Link` from `next/link` sets `prefetch={false}`: prefetching all visible links made up almost half of the requests to the site (KBX-1812).
+
 ### Styling
 
 - Tailwind utility classes directly in JSX. Use `cn()` from `src/lib/utils/cn.ts` (clsx + tailwind-merge) when composing conditional/merged class names — don't hand-concatenate class strings.

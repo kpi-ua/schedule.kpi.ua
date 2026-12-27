@@ -27,6 +27,7 @@ export const LecturerProperty = ({ lecturer }: Props) => {
         className="text-primary-font"
         onClick={handleLecturerClick}
         href={routes.LECTURER + `?lecturerId=${lecturer.id}`}
+        prefetch={false}
       >
         {lecturer.name}
       </Link>
